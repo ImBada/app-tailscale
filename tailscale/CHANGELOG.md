@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.31.0-openclaw.1
+
+- Synced with upstream v0.31.0 (c8eba01), preserving the OpenClaw integration.
+- Updated Tailscale to v1.106.3 and the app base image to v21.1.1.
+- Updated nginx to v1.30.8-r1.
+- Renamed the always_use_derp option to tweaks.always_use_derp; existing
+  configurations are migrated automatically.
+- Added the tweaks.force_noise_443 option.
+- Refactored finish-script logging, finish timeouts, and subnet protection log
+  messages.
+- Cleaned up the S6 service dependency graph, including the redundant
+  post-tailscaled dependency of the OpenClaw share service.
+
 ## 0.30.6-openclaw.1
 
 - Synced with upstream v0.30.6 (8415df4), preserving the OpenClaw integration.
